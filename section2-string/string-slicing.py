@@ -1,0 +1,16 @@
+course = "Python ile programlama"
+print(course[0])
+print(course[-1])
+
+piece = len(course)
+print(piece)
+print(course[piece - 1])
+print(course[0:5])
+print(course[:6])
+print(course[11:22])
+print(course[5:])
+print(course[-10:-1])
+print(course[0:20:1])
+print(course[0:20:2])
+print(course[::])
+print(course[::2])

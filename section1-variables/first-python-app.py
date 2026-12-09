@@ -1,0 +1,3 @@
+
+
+print("Merhaba BTK Akademi")
